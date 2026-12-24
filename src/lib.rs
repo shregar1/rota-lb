@@ -122,7 +122,7 @@ pub use configs::tls as tls;
 
 // Public re-exports.
 pub use traits::backend::{Backend, Connection};
-pub use services::balancer::{GuardedConnection, LoadBalancer};
+pub use services::balancer::{GuardedConnection, LoadBalancer, PassiveBackendInfo};
 pub use constants::*;
 pub use error::Error;
 pub use factory::{BackendFactory, BackendOutput};
